@@ -1,0 +1,8 @@
+.env
+.env.*
+.adk/
+.git/
+.pytest_cache/
+__pycache__/
+tests/
+*.py[cod]
